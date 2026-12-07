@@ -1,0 +1,4 @@
+student_id,activity,category,hours
+20261001,Robotics Workshop,Technical,3.5
+20261002,Football Tournament,Sports,2.0
+20261001,Coding Club,technical,1.5
