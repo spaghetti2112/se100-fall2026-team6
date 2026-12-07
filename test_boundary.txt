@@ -1,0 +1,8 @@
+student_id,activity,category,hours
+40260001,Robotics Workshop,Technical,0.01
+40260001,Python Seminar,technical,4
+40260002,Football Tournament,Sports,4
+40260003,Basketball Training,SPORTS,2.5
+  40260004  ,  Food Bank Support  ,  Volunteer  ,  1.25
+40260002,Chess Competition,Recreation,100
+40260005,Marathon Volunteering,Volunteer,100
