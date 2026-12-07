@@ -1,0 +1,13 @@
+student_id,activity,category,hours
+30260001,Robotics Workshop,Technical,3.5
+30260002,Football Tournament,Sports,2.0
+30260003,Yoga Session,Sports,abc
+30260004,Chess Club,Recreation,0
+30260005,Community Cleanup,Volunteer,-2
+30260006,Design Seminar,Academic
+,Missing Student ID,Technical,2
+30260007,,Sports,2
+30260008,Missing Category,,3
+30260009,Too,Many,Fields,2
+
+30260010,Python Seminar,Technical,1.5
